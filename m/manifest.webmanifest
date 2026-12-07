@@ -1,7 +1,7 @@
 {
-  "name": "Tidy Notes",
-  "short_name": "Tidy Notes",
-  "description": "회사 PC에서 쓴 Tidy Notes 노트를 휴대폰에서 봅니다.",
+  "name": "tidy notes",
+  "short_name": "tidy notes",
+  "description": "회사 PC에서 쓴 tidy notes 노트를 휴대폰에서 봅니다.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
